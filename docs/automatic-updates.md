@@ -13,9 +13,9 @@ GitHub Pages has no content-write API, R2 state or MCP server. Do not call the o
 ## Canonical source and checksum record
 
 - Repository: `cantayus/cantay-academic-website`, branch `main`.
-- Current source identity: Google Drive file `1BrqPNXyQPgYKTzKbj5nD-EmhQlvbMIeq`.
-- Public view: `https://drive.google.com/file/d/1BrqPNXyQPgYKTzKbj5nD-EmhQlvbMIeq/view`.
-- Public PDF download: `https://drive.google.com/uc?export=download&id=1BrqPNXyQPgYKTzKbj5nD-EmhQlvbMIeq`.
+- Current source identity: Google Drive file `1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr`.
+- Public view: `https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/view`.
+- Public PDF download: `https://drive.google.com/uc?export=download&id=1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr`.
 - Reconciliation record: `content/resume-sync.json`. Its `checksumSha256` identifies the PDF already reconciled with the repository, not the website build or the JSON file itself.
 
 The initial record contains the independently verified baseline checksum. It does not assert that the new GitHub automation has run. Keep the file ID when replacing the CV using Drive's Manage versions feature. On future runs, compare the record with `profile.resume.driveFileId`; if source identities conflict and an intentional owner change is not established, preserve current facts and report the mismatch rather than guessing.

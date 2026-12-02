@@ -3,5 +3,5 @@ export type ResearchFigure={id:string;paperId:string;title:string;caption:string
 export type SiteData={profile:Record<string,any>;research:Paper[];lastSync?:Record<string,any>|null};
 export const TOPICS=['Political science','Artificial intelligence','Social behavior','Environmental studies','Game studies','Research methods'];
 export const TOPIC_ALIASES:Record<string,string>={"Politics & place":"Political science","AI & society":"Artificial intelligence","Networks & behavior":"Social behavior","Environment":"Environmental studies","Games & history":"Game studies","Methods":"Research methods"};
-export const DRIVE_URL='https://drive.google.com/file/d/1BrqPNXyQPgYKTzKbj5nD-EmhQlvbMIeq/view';
+export const DRIVE_URL='https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/view';
 export const FORM_URL='https://docs.google.com/forms/d/e/1FAIpQLSfa1hPCgPNZVEkTEK1ZenvCadhhmvpf2r6vVJ2dKpmpkTDRGw/viewform';

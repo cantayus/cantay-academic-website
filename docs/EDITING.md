@@ -33,7 +33,7 @@ Add or update games in `profile.games`. The homepage, Games page and Teaching pa
 
 The Software page and homepage feature use `profile.software`. Keep verified public links, exact install names, feature descriptions, related-paper IDs, visuals and credits. Use `devise-greenness`, not the unrelated `devise`. Distinguish published Python packages from research implementations. Keep Playable Past linked to `https://playablepast.com/`.
 
-The CV's public Drive file ID is `1BrqPNXyQPgYKTzKbj5nD-EmhQlvbMIeq`. Replace its PDF through **Manage versions → Upload new version** to preserve the direct preview. Do not add CV download links or display an update date. Updating that PDF does not by itself rewrite the website's biography or paper entries; follow [automatic updates](automatic-updates.md) for structured reconciliation. Do not change the recorded checksum until that exact PDF has actually been checked and reconciled.
+The CV's public Drive file ID is `1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr`. Replace its PDF through **Manage versions → Upload new version** to preserve the direct preview. Do not add CV download links or display an update date. Updating that PDF does not by itself rewrite the website's biography or paper entries; follow [automatic updates](automatic-updates.md) for structured reconciliation. Do not change the recorded checksum until that exact PDF has actually been checked and reconciled.
 
 ## Owner's editorial requirements
 

@@ -1,7 +1,7 @@
 import json
 from pathlib import Path
 OUT=Path(__file__).parent
-CV='https://drive.google.com/file/d/1BrqPNXyQPgYKTzKbj5nD-EmhQlvbMIeq/view'
+CV='https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/view'
 R=[]
 def add(id,title,authors,year,status,venue,topics,methods,summary,ssrn=None,doi=None,urls=None,basis='Latest local résumé (21 November 2026); title and bibliographic listing only.',reviewed=False,question=None,findings=None,category=None,stories=None):
  links=[{'label':label,'url':url} for label,url in (urls or [])]

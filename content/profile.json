@@ -520,13 +520,13 @@
     "embedUrl": "https://docs.google.com/forms/d/e/1FAIpQLSfa1hPCgPNZVEkTEK1ZenvCadhhmvpf2r6vVJ2dKpmpkTDRGw/viewform?embedded=true"
   },
   "resume": {
-    "driveFileId": "1BrqPNXyQPgYKTzKbj5nD-EmhQlvbMIeq",
-    "viewUrl": "https://drive.google.com/file/d/1BrqPNXyQPgYKTzKbj5nD-EmhQlvbMIeq/view",
-    "previewUrl": "https://drive.google.com/file/d/1BrqPNXyQPgYKTzKbj5nD-EmhQlvbMIeq/preview",
-    "downloadUrl": "https://drive.google.com/uc?id=1BrqPNXyQPgYKTzKbj5nD-EmhQlvbMIeq&export=download",
+    "driveFileId": "1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr",
+    "viewUrl": "https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/view",
+    "previewUrl": "https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/preview",
+    "downloadUrl": "https://drive.google.com/uc?id=1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr&export=download",
     "baselineFile": "Cantay_Resume.pdf",
-    "baselineDate": "2026-11-21",
-    "baselineSha256": "09e79327eee48ded5358fd071be097e518e99b471f05f6eead7c3b9c5cd60a07"
+    "baselineDate": "2026-12-02",
+    "baselineSha256": "9870471a640d21ea74daf7e9beb1306bfb1997cdb47172737274bd9737faeb41"
   },
   "socialLinks": [
     {
