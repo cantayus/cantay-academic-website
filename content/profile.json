@@ -66,6 +66,15 @@
       "id": "appointments-associate-professor-of-instruction-in-data-science-and-ai-university-of-rochester-2024"
     },
     {
+      "title": "Research Leader",
+      "institution": "Oxford Computational Political Science Group",
+      "years": "2026–2027",
+      "startYear": 2026,
+      "endYear": 2027,
+      "current": true,
+      "id": "appointments-research-leader-oxford-computational-political-science-group-2026"
+    },
+    {
       "title": "Organizer, Summer Institute in Computational Social Science (SICSS)",
       "institution": "University of Rochester",
       "years": "2022–present",
@@ -406,21 +415,40 @@
   ],
   "games": [
     {
+      "id": "games-gradient-descent",
+      "name": "Gradient Descent",
+      "url": "https://www.gradientdescentgame.net/",
+      "description": "Guide Theta downhill through seven landscapes to explore gradient descent, step size, momentum, and other ideas used to train machine learning models.",
+      "category": "Machine learning",
+      "analyticsId": "gradient_descent",
+      "image": "/games/gradient-descent.webp",
+      "imageAlt": "Gradient Descent title screen, with Theta and a layered landscape at dusk",
+      "sourceUrl": "https://cantayus.github.io/gradient-descent/",
+      "repositoryUrl": "https://github.com/cantayus/gradient-descent"
+    },
+    {
+      "name": "The Missing Variable",
+      "url": "https://themissingvariable.net/",
+      "description": "Travel by rail and solve data science puzzles to investigate why a town reads fewer different books as its library’s recommendations become more accurate.",
+      "id": "games-the-missing-variable",
+      "image": "/games/missing-variable.jpg",
+      "imageAlt": "The Missing Variable title screen, showing the game’s riverside town",
+      "sourceUrl": "https://cantayus.github.io/the-missing-variable/",
+      "category": "Data science & artificial intelligence",
+      "analyticsId": "missing_variable",
+      "repositoryUrl": "https://github.com/cantayus/the-missing-variable"
+    },
+    {
       "name": "The Society Atlas",
       "url": "https://thesocietyatlas.net/",
       "description": "A computational social science browser game: explore university campuses, meet researchers, and solve puzzles about data, networks, and human behavior.",
       "image": "/games/society-atlas.jpg",
       "imageAlt": "The Society Atlas title screen, showing its campus and research adventure menu",
-      "id": "games-the-society-atlas"
-    },
-    {
-      "name": "The Missing Variable",
-      "url": "https://themissingvariable.net/",
-      "description": "A quiet exploration game about data, learning machines, and a library’s missing column. Travel between places, gather evidence, and learn one new idea at each stop.",
-      "id": "games-the-missing-variable",
-      "image": "/games/missing-variable.jpg",
-      "imageAlt": "The Missing Variable title screen, showing the game’s riverside town",
-      "sourceUrl": "https://cantayus.github.io/the-missing-variable/"
+      "id": "games-the-society-atlas",
+      "category": "Computational social science",
+      "analyticsId": "society_atlas",
+      "sourceUrl": "https://cantayus.github.io/society-atlas/",
+      "repositoryUrl": "https://github.com/cantayus/society-atlas"
     }
   ],
   "teaching": {
@@ -638,7 +666,7 @@
         "description": "I supervise student projects in computational social science and AI."
       }
     ],
-    "aboutIntro": "My work spans empirical and methodological applications in computational social science, computer vision, generative AI, natural language processing, and video games. I focus on interpretable, scalable methods for measuring behavior, narratives, and emotions across platforms. I also build open-source research tools and mentor student researchers.",
+    "aboutIntro": "I am also a research leader with the Oxford Computational Political Science Group for 2026–2027. My research uses computer vision, language models, and network analysis to study politics and social behavior. I develop open-source tools and work with student researchers.",
     "softwareIntro": "I develop and collaborate on Python tools for working with images, video, speech, and the web. These projects turn research methods into software that others can inspect, adapt, and use."
   },
   "editorialPreferences": {
@@ -667,11 +695,11 @@
     "softwarePresentation": "Keep a prominent Software section and highlight PlayablePast.com. Use verified public repository examples or original paper figures, preserve image credits, and distinguish published Python packages from research implementations. Do not use promotional composite illustrations with unclear provenance. Do not expose private repository links or invent package-install commands."
   },
   "featuredResearch": [
+    "judicial-coalitions",
+    "cf-rcp",
     "judicial-voice",
     "partisan-visibility",
     "resurrecting-theology",
-    "campus-sustainability",
-    "judges-emotions",
-    "legopolitics"
+    "campus-sustainability"
   ]
 }

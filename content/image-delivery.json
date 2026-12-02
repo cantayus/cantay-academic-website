@@ -86,6 +86,36 @@
           "type": "image/webp"
         }
       ]
+    },
+    {
+      "id": "gradient-descent",
+      "source": "/games/gradient-descent.webp",
+      "sourceWidth": 1600,
+      "sourceHeight": 900,
+      "sourceSha256": "9a6e2afaaf2a3586f2c7a00ce92ca104461f4cf544bd130d4c223ce4c8040274",
+      "variants": [
+        {
+          "src": "/games/gradient-descent-640.webp",
+          "width": 640,
+          "height": 360,
+          "bytes": 49996,
+          "type": "image/webp"
+        },
+        {
+          "src": "/games/gradient-descent-1280.webp",
+          "width": 1280,
+          "height": 720,
+          "bytes": 168504,
+          "type": "image/webp"
+        },
+        {
+          "src": "/games/gradient-descent.webp",
+          "width": 1600,
+          "height": 900,
+          "bytes": 289844,
+          "type": "image/webp"
+        }
+      ]
     }
   ]
 }

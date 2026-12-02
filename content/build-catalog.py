@@ -3,7 +3,7 @@ from pathlib import Path
 OUT=Path(__file__).parent
 CV='https://drive.google.com/file/d/1BrqPNXyQPgYKTzKbj5nD-EmhQlvbMIeq/view'
 R=[]
-def add(id,title,authors,year,status,venue,topics,methods,summary,ssrn=None,doi=None,urls=None,basis='Latest local résumé (21 November 2026); title and bibliographic listing only.',reviewed=False,question=None,findings=None,category=None):
+def add(id,title,authors,year,status,venue,topics,methods,summary,ssrn=None,doi=None,urls=None,basis='Latest local résumé (21 November 2026); title and bibliographic listing only.',reviewed=False,question=None,findings=None,category=None,stories=None):
  links=[{'label':label,'url':url} for label,url in (urls or [])]
  sources=[url for label,url in (urls or [])]
  if ssrn:
@@ -20,9 +20,44 @@ def add(id,title,authors,year,status,venue,topics,methods,summary,ssrn=None,doi=
  if ssrn:d['ssrnId']=str(ssrn)
  if doi:d['doi']=doi
  if category:d['category']=category
+ if stories:d['stories']=stories
  R.append(d)
 CC='Cantay Caliskan'
 P='Political science'; A='Artificial intelligence'; N='Social behavior'; E='Environmental studies'; G='Game studies'; M='Research methods'
+# December 2026 working papers reviewed from the supplied manuscripts.
+add(
+ 'judicial-coalitions',
+ 'Judicial Coalitions and Precedent Citation at the European Court of Human Rights: A Multimodal Network Analysis of Written Records and Hearing Videos, 1998–2026',
+ [CC,'Ezgi Siir Kibris'],2026,'Working paper',None,[P,M],['Network analysis','Multimodal analysis'],
+ 'We use written decisions and public hearings to study how judges vote together and how precedents enter the Court’s reasoning. The data cover 225 judges, 573 rulings, and 305 linked hearings from 1998 to 2026.',
+ ssrn='7769678',urls=[('Full paper','/papers/judicial-coalitions.pdf')],reviewed=True,
+ basis='Author-supplied 59-page manuscript (court_networks_paper_V10.pdf). SSRN lists the manuscript date as 29 November 2026.',
+ findings=[
+  'Judges who had dissented together were more likely to co-sign later, even after accounting for how often each judge dissented.',
+  'A reconstructed seating lottery provided little evidence that sitting with an unexpected former co-dissenter affected dissent or co-signing.',
+  'In a matched sample, adding precedents mentioned in hearings raised top-20 retrieval of relevant precedents from 9.85% to 13.99%.'
+ ],stories=[{
+  'id':'spoken-precedents','title':'Precedents mentioned in hearings',
+  'paragraphs':['For 159 cases with hearing data, we ranked earlier rulings to see which ones the Court would cite. The ranking recovered more relevant precedents when it included the cases mentioned aloud. Judges’ own voting records, by comparison, accounted for nearly all of the improvement in predicting individual dissents.'],
+  'limitations':['A precedent brought up in a hearing may already be prominent in the written arguments. The association fell substantially after accounting for the written material we could observe.'],
+  'sourcePages':[21,23],'sourceUrl':'/papers/judicial-coalitions.pdf#page=21'
+ }])
+add(
+ 'cf-rcp','CF-RCP for Metric Inter-Pedestrian Distance Estimation from Hovering UAVs',
+ [CC,'Yichen Li','Muchen Zhong'],2026,'Working paper',None,[M],['Computer vision','Distance estimation','Aerial imagery'],
+ 'CF-RCP measures the distance between pedestrians in drone footage using a single mapping from the image to the ground plane. It works without knowing the camera settings, drone altitude, or pedestrians’ heights.',
+ ssrn='7752938',urls=[('Full paper','/papers/cf-rcp.pdf')],reviewed=True,
+ basis='Author-supplied 16-page manuscript (distance_and_drone_paper.pdf). Author order follows the manuscript and SSRN, which lists a revision date of 25 November 2026.',
+ findings=[
+  'Across 38 manually checked crossings in one recording, estimated positions were an average of 12.2 cm from the painted court line.',
+  'When the lower half of pedestrian silhouettes was masked, mean distance error remained 12.0–12.1 cm in the court-based tests. Measuring from the feet directly produced 39.5–40.2 cm of error.',
+  'In a separate flight, mean distance error was 16.4 cm after stabilizing the footage using image features.'
+ ],stories=[{
+  'id':'court-line-check','title':'Checking positions against court lines',
+  'paragraphs':['A person’s head and feet project to different points on the ground in an overhead video. Simply mapping the center of a detection box can misplace the person. To check the correction, we marked frames in which pedestrians crossed painted tennis court lines and measured the distance between the estimate and the line.'],
+  'limitations':['The recordings came from one tennis court with five adults. The marked crossings provide independent checks at those moments. Continuous distance comparisons use a reference derived from the imagery.'],
+  'sourcePages':[8,13],'sourceUrl':'/papers/cf-rcp.pdf#page=8'
+ }])
 # Latest supplied manuscripts.
 add('campus-sustainability','What street-level imagery can and cannot tell us about campus sustainability: a measurement study of 252 U.S. campuses',[CC,'Hari Acharya','Nyaradzo Mararanje','Albert Mejooli','Zhihan Zhang'],2026,'Working paper',None,[E,M],['Computer vision','Street-level imagery','Predictive modeling'], 'A measurement study links street-level and aerial imagery to 252 U.S. campuses and tests what visible conditions can reveal about sustainability ratings. Imagery captures features such as vegetation but explains only a limited share of institutional sustainability scores.',urls=[('Full paper','/papers/campus-sustainability.pdf')],basis='Supplied manuscript dated 30 October 2026; full text reviewed, including discussion and limitations. CV hyperlink for this title is misassigned and is not used.',reviewed=True,question='What can campus imagery credibly measure about sustainability?',findings=['Imagery explained at most about 10% of variation in STARS overall scores across evaluated models.','Vegetation measurements aligned across street-level and aerial imagery, with substantial seasonality.','The proposed Visible Campus Environment Index describes visible conditions rather than institutional sustainability performance.'])
 add('resurrecting-theology','Resurrecting Theology: When Historical Scholars Confront the Modern World Through AI',[CC,'Mija Aleksandraviciute','Anna Fang'],2026,'Working paper',None,[A,M],['Large language models','Retrieval-augmented generation','Survey simulation'],'Six language models answer survey questions in the personas of 23 religious and intellectual figures. The study compares responses with and without retrieved texts and finds that model identity accounts for more variation than tradition and scholar combined.',ssrn='7733918',urls=[('Full paper','/papers/resurrecting-theology.pdf')],basis='Supplied November 2026 manuscript; abstract and full text reviewed by the PDF review agent. Supplied manuscript takes precedence over older conference descriptions.',reviewed=True,question='Whose views does an AI-generated historical persona express?',findings=['The study records 528,375 responses across six language models.','In the main WVS retrieval panel, model identity accounts for 37% of item-level variance, versus 17% for tradition and scholar together.','Retrieval separates personas but does not improve the tested historical contrasts.'])

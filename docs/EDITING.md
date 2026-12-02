@@ -29,7 +29,7 @@ The homepage research order follows `profile.featuredResearch`. Place new studie
 
 ## Games, software and the CV
 
-Game URLs are in `profile.games`; changing the appropriate `url` updates the homepage and Games page after deployment. The Missing Variable uses `https://themissingvariable.net/`. Its existing screenshots are independent of its address.
+Add or update games in `profile.games`. The homepage, Games page and Teaching page use the same list and order. Keep each game's `id` and `analyticsId` when editing its name or URL. Use a screenshot from the game and include `imageAlt` so the image is accessible.
 
 The Software page and homepage feature use `profile.software`. Keep verified public links, exact install names, feature descriptions, related-paper IDs, visuals and credits. Use `devise-greenness`, not the unrelated `devise`. Distinguish published Python packages from research implementations. Keep Playable Past linked to `https://playablepast.com/`.
 

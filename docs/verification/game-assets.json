@@ -1,0 +1,62 @@
+{
+  "checkedOn": "2026-12-02",
+  "cvSource": "Latest supplied Cantay_Resume.pdf, page 4",
+  "gameSources": [
+    {
+      "name": "Gradient Descent",
+      "playUrl": "https://www.gradientdescentgame.net/",
+      "directGameUrl": "https://cantayus.github.io/gradient-descent/",
+      "repositoryUrl": "https://github.com/cantayus/gradient-descent",
+      "descriptionSource": "https://github.com/cantayus/gradient-descent/blob/main/README.md"
+    },
+    {
+      "name": "The Missing Variable",
+      "playUrl": "https://themissingvariable.net/",
+      "directGameUrl": "https://cantayus.github.io/the-missing-variable/",
+      "repositoryUrl": "https://github.com/cantayus/the-missing-variable",
+      "descriptionSource": "https://github.com/cantayus/the-missing-variable/blob/main/README.md"
+    },
+    {
+      "name": "The Society Atlas",
+      "playUrl": "https://thesocietyatlas.net/",
+      "directGameUrl": "https://cantayus.github.io/society-atlas/",
+      "repositoryUrl": "https://github.com/cantayus/society-atlas",
+      "descriptionSource": "https://github.com/cantayus/society-atlas/blob/main/README.md"
+    }
+  ],
+  "newImage": {
+    "credit": "Screenshot from Gradient Descent, created by Cantay Caliskan. Artwork is drawn by the game program.",
+    "sourcePageUrl": "https://github.com/cantayus/gradient-descent/blob/main/docs/shot-title-dusk.png",
+    "sourceImageUrl": "https://raw.githubusercontent.com/cantayus/gradient-descent/main/docs/shot-title-dusk.png",
+    "sourceGitBlobSha": "d2c21c0c1a6e3ee48a83f771be53ad40e191e8b0",
+    "sourceDimensions": [
+      1600,
+      900
+    ],
+    "sourceSha256": "6914cc9fea46d38b3e9181d6392fd579a1788b7091372ca4a2faf3827f66b4a8",
+    "processing": "Full frame preserved. High-quality WebP encoding, Lanczos downsampling only. No cropping, upscaling, sharpening, or generated artwork.",
+    "variants": [
+      {
+        "src": "/games/gradient-descent-640.webp",
+        "width": 640,
+        "height": 360,
+        "bytes": 49996,
+        "type": "image/webp"
+      },
+      {
+        "src": "/games/gradient-descent-1280.webp",
+        "width": 1280,
+        "height": 720,
+        "bytes": 168504,
+        "type": "image/webp"
+      },
+      {
+        "src": "/games/gradient-descent.webp",
+        "width": 1600,
+        "height": 900,
+        "bytes": 289844,
+        "type": "image/webp"
+      }
+    ]
+  }
+}

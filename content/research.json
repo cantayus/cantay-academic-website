@@ -1,5 +1,126 @@
 [
   {
+    "id": "judicial-coalitions",
+    "title": "Judicial Coalitions and Precedent Citation at the European Court of Human Rights: A Multimodal Network Analysis of Written Records and Hearing Videos, 1998–2026",
+    "authors": [
+      "Cantay Caliskan",
+      "Ezgi Siir Kibris"
+    ],
+    "year": 2026,
+    "status": "Working paper",
+    "venue": null,
+    "topics": [
+      "Political science",
+      "Research methods"
+    ],
+    "methods": [
+      "Network analysis",
+      "Multimodal analysis"
+    ],
+    "summary": "We use written decisions and public hearings to study how judges vote together and how precedents enter the Court’s reasoning. The data cover 225 judges, 573 rulings, and 305 linked hearings from 1998 to 2026.",
+    "question": null,
+    "findings": [
+      "Judges who had dissented together were more likely to co-sign later, even after accounting for how often each judge dissented.",
+      "A reconstructed seating lottery provided little evidence that sitting with an unexpected former co-dissenter affected dissent or co-signing.",
+      "In a matched sample, adding precedents mentioned in hearings raised top-20 retrieval of relevant precedents from 9.85% to 13.99%."
+    ],
+    "links": [
+      {
+        "label": "Full paper",
+        "url": "/papers/judicial-coalitions.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7769678"
+      }
+    ],
+    "fullTextReviewed": true,
+    "sourceBasis": "Author-supplied 59-page manuscript (court_networks_paper_V10.pdf). SSRN lists the manuscript date as 29 November 2026.",
+    "sourceUrls": [
+      "/papers/judicial-coalitions.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7769678"
+    ],
+    "ssrnId": "7769678",
+    "stories": [
+      {
+        "id": "spoken-precedents",
+        "title": "Precedents mentioned in hearings",
+        "paragraphs": [
+          "For 159 cases with hearing data, we ranked earlier rulings to see which ones the Court would cite. The ranking recovered more relevant precedents when it included the cases mentioned aloud. Judges’ own voting records, by comparison, accounted for nearly all of the improvement in predicting individual dissents."
+        ],
+        "limitations": [
+          "A precedent brought up in a hearing may already be prominent in the written arguments. The association fell substantially after accounting for the written material we could observe."
+        ],
+        "sourcePages": [
+          21,
+          23
+        ],
+        "sourceUrl": "/papers/judicial-coalitions.pdf#page=21"
+      }
+    ]
+  },
+  {
+    "id": "cf-rcp",
+    "title": "CF-RCP for Metric Inter-Pedestrian Distance Estimation from Hovering UAVs",
+    "authors": [
+      "Cantay Caliskan",
+      "Yichen Li",
+      "Muchen Zhong"
+    ],
+    "year": 2026,
+    "status": "Working paper",
+    "venue": null,
+    "topics": [
+      "Research methods"
+    ],
+    "methods": [
+      "Computer vision",
+      "Distance estimation",
+      "Aerial imagery"
+    ],
+    "summary": "CF-RCP measures the distance between pedestrians in drone footage using a single mapping from the image to the ground plane. It works without knowing the camera settings, drone altitude, or pedestrians’ heights.",
+    "question": null,
+    "findings": [
+      "Across 38 manually checked crossings in one recording, estimated positions were an average of 12.2 cm from the painted court line.",
+      "When the lower half of pedestrian silhouettes was masked, mean distance error remained 12.0–12.1 cm in the court-based tests. Measuring from the feet directly produced 39.5–40.2 cm of error.",
+      "In a separate flight, mean distance error was 16.4 cm after stabilizing the footage using image features."
+    ],
+    "links": [
+      {
+        "label": "Full paper",
+        "url": "/papers/cf-rcp.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7752938"
+      }
+    ],
+    "fullTextReviewed": true,
+    "sourceBasis": "Author-supplied 16-page manuscript (distance_and_drone_paper.pdf). Author order follows the manuscript and SSRN, which lists a revision date of 25 November 2026.",
+    "sourceUrls": [
+      "/papers/cf-rcp.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7752938"
+    ],
+    "ssrnId": "7752938",
+    "stories": [
+      {
+        "id": "court-line-check",
+        "title": "Checking positions against court lines",
+        "paragraphs": [
+          "A person’s head and feet project to different points on the ground in an overhead video. Simply mapping the center of a detection box can misplace the person. To check the correction, we marked frames in which pedestrians crossed painted tennis court lines and measured the distance between the estimate and the line."
+        ],
+        "limitations": [
+          "The recordings came from one tennis court with five adults. The marked crossings provide independent checks at those moments. Continuous distance comparisons use a reference derived from the imagery."
+        ],
+        "sourcePages": [
+          8,
+          13
+        ],
+        "sourceUrl": "/papers/cf-rcp.pdf#page=8"
+      }
+    ]
+  },
+  {
     "id": "campus-sustainability",
     "title": "What street-level imagery can and cannot tell us about campus sustainability: a measurement study of 252 U.S. campuses",
     "authors": [
