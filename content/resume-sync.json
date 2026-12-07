@@ -6,10 +6,10 @@
     "viewUrl": "https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/view",
     "downloadUrl": "https://drive.google.com/uc?export=download&id=1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr"
   },
-  "checksumSha256": "9870471a640d21ea74daf7e9beb1306bfb1997cdb47172737274bd9737faeb41",
+  "checksumSha256": "6d9478cffb2e00793151d31c0a94dff911636ca0e5b06e494b28298419394f96",
   "baselineDate": "2026-12-02",
-  "observedAt": "2026-12-02T16:32:49.685Z",
-  "reconciledAt": "2026-12-02T16:33:34.192Z",
-  "sourceBasis": "The new public Google Drive PDF matched the supplied December CV byte for byte. Profile facts, working-paper listings, and the game were reconciled with the reviewed CV and primary sources.",
-  "baseCommitSha": "44ce8cda81a6c8b832c39dd12986d36f062f966a"
+  "observedAt": "2026-12-07T13:05:00Z",
+  "reconciledAt": "2026-12-07T13:05:00Z",
+  "sourceBasis": "The size and MD5 of the current canonical Google Drive file matched the supplied résumé. The SHA-256 was computed from that PDF. The résumé was reconciled against the research catalog and profile, and the new working paper and game were checked against the manuscript and game.",
+  "baseCommitSha": "ba249d8b2c2468f194c17e13b15e122d71be5a1c"
 }

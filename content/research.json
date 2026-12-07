@@ -1,5 +1,51 @@
 [
   {
+    "id": "who-do-judges-challenge",
+    "title": "Who Do Judges Challenge? Vocal Pitch and Judicial Voting at the European Court of Human Rights",
+    "authors": [
+      "Ezgi Siir Kibris",
+      "Cantay Caliskan"
+    ],
+    "year": 2026,
+    "status": "Working paper",
+    "venue": null,
+    "topics": [
+      "Political science",
+      "Social behavior",
+      "Research methods"
+    ],
+    "methods": [
+      "Audio analysis",
+      "Speaker attribution",
+      "Within-judge comparisons",
+      "Out-of-sample prediction"
+    ],
+    "summary": "We studied recordings of 318 hearings at the European Court of Human Rights from 2007 to 2026. Knowing which side a judge questioned helped predict how that judge would vote in cases held out for testing. Adding vocal pitch did not reliably improve those predictions.",
+    "question": "Do the questions judges ask in public reveal how they will vote in private?",
+    "findings": [
+      "We verified who spoke in 1,858 questions with usable pitch measurements and checked 3,965 individual votes against the Court’s judgments.",
+      "Judges who questioned only the government later voted against it 67% of the time. Judges who questioned only the applicant later voted against the applicant 57% of the time.",
+      "Challenges made up 51% of questions to the side a judge later voted against and 43% of questions to the side the judge supported."
+    ],
+    "links": [
+      {
+        "label": "Full paper",
+        "url": "/papers/who-do-judges-challenge.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7795118"
+      }
+    ],
+    "fullTextReviewed": true,
+    "sourceBasis": "Author-supplied manuscript reviewed in December 2026. The accompanying résumé lists the study as a working paper and links to SSRN abstract 7795118.",
+    "sourceUrls": [
+      "/papers/who-do-judges-challenge.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7795118"
+    ],
+    "ssrnId": "7795118"
+  },
+  {
     "id": "judicial-coalitions",
     "title": "Judicial Coalitions and Precedent Citation at the European Court of Human Rights: A Multimodal Network Analysis of Written Records and Hearing Videos, 1998–2026",
     "authors": [

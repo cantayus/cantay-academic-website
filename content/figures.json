@@ -1,5 +1,22 @@
 [
   {
+    "id": "judicial-questioning",
+    "paperId": "who-do-judges-challenge",
+    "sourceFile": "Who_Do_Judges_Challenge_Overleaf.pdf",
+    "page": 16,
+    "figure": "Figure 5",
+    "title": "Whom judges questioned and how they voted",
+    "caption": "The panels show which questions went to each party, how often judges found a violation depending on whom they questioned, and how often they challenged the side they later voted against or supported.",
+    "alt": "Three panels compare question types and votes. Judges voted to find a violation 67% of the time after questioning only the government and 43% after questioning only the applicant.",
+    "kind": "chart",
+    "credit": "Ezgi Siir Kibris and Cantay Caliskan (2026), Figure 5",
+    "src": "/research/judicial-questioning.webp",
+    "width": 1524,
+    "height": 885,
+    "paperUrl": "/papers/who-do-judges-challenge.pdf#page=17",
+    "captionIsVerbatim": false
+  },
+  {
     "id": "campus-panoramas",
     "paperId": "campus-sustainability",
     "sourceFile": "7733838.pdf",

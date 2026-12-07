@@ -415,6 +415,17 @@
   ],
   "games": [
     {
+      "id": "games-the-little-pony-of-narbonne-gate",
+      "name": "The Little Pony of Narbonne Gate",
+      "url": "https://cantayus.github.io/the-little-pony-of-narbonne-gate/",
+      "description": "Ride with Fig through eight medieval adventures to complete a white mare’s map. Balance bales of wool on a barge using weighted means, pick the stepping stone with the median value, and find the quickest route between inns.",
+      "category": "Data science",
+      "analyticsId": "little_pony_of_narbonne_gate",
+      "image": "/games/narbonne-gate.webp",
+      "imageAlt": "Title screen of The Little Pony of Narbonne Gate, with Fig outside a stone gate and villagers gathered nearby.",
+      "repositoryUrl": "https://github.com/cantayus/the-little-pony-of-narbonne-gate"
+    },
+    {
       "id": "games-gradient-descent",
       "name": "Gradient Descent",
       "url": "https://www.gradientdescentgame.net/",
@@ -695,11 +706,11 @@
     "softwarePresentation": "Keep a prominent Software section and highlight PlayablePast.com. Use verified public repository examples or original paper figures, preserve image credits, and distinguish published Python packages from research implementations. Do not use promotional composite illustrations with unclear provenance. Do not expose private repository links or invent package-install commands."
   },
   "featuredResearch": [
+    "who-do-judges-challenge",
     "judicial-coalitions",
     "cf-rcp",
     "judicial-voice",
     "partisan-visibility",
-    "resurrecting-theology",
-    "campus-sustainability"
+    "resurrecting-theology"
   ]
 }
