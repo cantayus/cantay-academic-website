@@ -415,6 +415,17 @@
   ],
   "games": [
     {
+      "id": "games-lost-byte",
+      "name": "Lost Byte",
+      "url": "https://cantayus.github.io/lost-byte/",
+      "description": "Follow Nova and Finn through ten worlds inside a computer. Jump through memory cells, ride a packet down a network cable, and repair machines to find your way home. Play solo or in local co-op.",
+      "category": "Computer science",
+      "analyticsId": "lost_byte",
+      "image": "/games/lost-byte.webp",
+      "imageAlt": "Lost Byte title screen with Nova, a screen-headed inventor, waving outside a campus building.",
+      "repositoryUrl": "https://github.com/cantayus/lost-byte"
+    },
+    {
       "id": "games-the-little-pony-of-narbonne-gate",
       "name": "The Little Pony of Narbonne Gate",
       "url": "https://cantayus.github.io/the-little-pony-of-narbonne-gate/",
