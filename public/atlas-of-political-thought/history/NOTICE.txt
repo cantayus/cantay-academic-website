@@ -1,0 +1,20 @@
+Historical geographic snapshots
+Atlas of Political Thought, adapted 17 December 2026
+
+Credit and licence
+André Ourednik and the contributors to Historical boundaries of world countries and cultural regions, including materials credited upstream to ThinkQuest Team C006628.
+https://github.com/aourednik/historical-basemaps
+https://github.com/aourednik/historical-basemaps/tree/2bc211ee968eef5706857a171e68c199ae47c80f/geojson
+https://ourednik.info/historicalmaps/
+
+The GeoJSON files and build recipe in this collection are licensed under the GNU General Public License, version 3. See LICENSE.txt in this directory. They come without warranty. These terms apply to this collection separately from the other datasets. The distributed maps are directly editable GeoJSON. A reproducible recipe with original source URLs and checksums is in source.zip. Retain the notice, the recipe and the license when redistributing this collection.
+
+How to read these maps
+The snapshots are approximate reconstructions for exploration at continental and global scales. Their labels may refer to a polity, people, colonial administration, or cultural or archaeological region. A colored area does not establish exact sovereignty, identity, ideology or opinion. Uncolored areas may have little coverage in this source. Borders can overlap and names can be anachronistic or disputed. Modern coastlines and historical coastlines may differ.
+
+The years follow the upstream filenames. Negative values denote BCE. No intermediate years were inferred. One date cannot describe every change within a year. The source remains a work in progress. Consult period-specific sources before academic use.
+
+Changes
+The atlas selected 53 snapshots from 3000 BCE through 2010 CE. Mapshaper simplified shared arcs, and Shapely repaired invalid individual polygons. Coordinates are WGS 84 longitude and latitude rounded to a grid of 0.001 degrees. The grid describes file precision, not historical certainty. The conversion omitted unnamed land, sub-grid fragments and empty shapes. Some small islands disappear at this scale. The NAME field is mapped to name. Optional precision values follow the source (1 approximate, 2 intermediate, 3 legally delimited). Where available, subjectTo records the source's attributed authority. Interpret both cautiously.
+
+A limited editorial pass corrected obvious label errors and duplicate areas. For example, Soviet Russia replaces a premature USSR label in 1920. A duplicate area in 1938 was removed where the source already shows Mandatory Palestine. The 1945 British India label spans three polygons instead of using later state names. Switzerland's name was restored to its unnamed mainland polygon in 1994, 2000 and 2010. The complete list is in corrections.py in the recipe. No comprehensive historical review has been made.

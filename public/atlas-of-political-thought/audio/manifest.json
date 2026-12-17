@@ -1,0 +1,122 @@
+[
+  {
+    "id": "01",
+    "title": "The Turning Sphere",
+    "instruments": "Harp, cello, viola, flute, frame drum",
+    "bpm": 66,
+    "beatsPerBar": 2,
+    "duration": 174.54545
+  },
+  {
+    "id": "02",
+    "title": "The Courtyard",
+    "instruments": "Double-course lute, clarinet, harp, frame drum",
+    "bpm": 81,
+    "beatsPerBar": 4,
+    "duration": 189.62963
+  },
+  {
+    "id": "03",
+    "title": "Paper and Ink",
+    "instruments": "Zither, harp, viola, flute",
+    "bpm": 61,
+    "beatsPerBar": 3,
+    "duration": 188.85246
+  },
+  {
+    "id": "04",
+    "title": "Crossing Waters",
+    "instruments": "Harp, marimba, pizzicato cello, hand percussion",
+    "bpm": 94,
+    "beatsPerBar": 4,
+    "duration": 183.82979
+  },
+  {
+    "id": "05",
+    "title": "The Long Road",
+    "instruments": "Flute, plucked strings, cello, hand percussion",
+    "bpm": 74,
+    "beatsPerBar": 4,
+    "duration": 181.62162
+  },
+  {
+    "id": "06",
+    "title": "After the Assembly",
+    "instruments": "Clarinet, string ensemble, harp",
+    "bpm": 62,
+    "beatsPerBar": 3,
+    "duration": 185.80645
+  },
+  {
+    "id": "07",
+    "title": "The Libraries of Baghdad",
+    "instruments": "Double-course lute, harp, flute, cello",
+    "bpm": 79,
+    "beatsPerBar": 3,
+    "duration": 182.27848
+  },
+  {
+    "id": "08",
+    "title": "The Silk Roads",
+    "instruments": "Zither, oboe, harp, frame drum",
+    "bpm": 77,
+    "beatsPerBar": 4,
+    "duration": 174.54545
+  },
+  {
+    "id": "09",
+    "title": "The Printing Press",
+    "instruments": "Lute, pizzicato cello, viola, flute",
+    "bpm": 82,
+    "beatsPerBar": 3,
+    "duration": 175.60976
+  },
+  {
+    "id": "10",
+    "title": "The Republic of Letters",
+    "instruments": "Plucked strings, oboe, viola, cello",
+    "bpm": 83,
+    "beatsPerBar": 4,
+    "duration": 185.06024
+  },
+  {
+    "id": "11",
+    "title": "The Southern Cross",
+    "instruments": "Guitar, flute, harp, hand percussion",
+    "bpm": 74,
+    "beatsPerBar": 2,
+    "duration": 181.62162
+  },
+  {
+    "id": "12",
+    "title": "Beyond the Mountains",
+    "instruments": "Low reed, cello, viola, lute",
+    "bpm": 62,
+    "beatsPerBar": 4,
+    "duration": 185.80645
+  },
+  {
+    "id": "13",
+    "title": "A Thousand Schools",
+    "instruments": "Zither, flute, harp, cello",
+    "bpm": 69,
+    "beatsPerBar": 3,
+    "duration": 187.82609
+  },
+  {
+    "id": "14",
+    "title": "The Night Observatory",
+    "instruments": "Harp, marimba, low strings, clarinet",
+    "bpm": 59,
+    "beatsPerBar": 3,
+    "duration": 195.25424
+  },
+  {
+    "id": "15",
+    "title": "Echoes of Tomorrow",
+    "instruments": "Harp, marimba, viola, flute, hand percussion",
+    "bpm": 84,
+    "beatsPerBar": 4,
+    "duration": 182.85714
+  }
+]

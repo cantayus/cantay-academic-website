@@ -1,0 +1,27 @@
+ATLAS OF POLITICAL THOUGHT
+Atlas created by Cantay Caliskan
+https://www.cantaycaliskan.net/
+
+Original score in fifteen movements, 45 minutes 55 seconds
+
+Composed and rendered for the atlas with generative software and an original
+Python score. A rising harp figure in The Turning Sphere reappears in the
+closing two movements. In each piece a second part introduces countermelody,
+pulse and ornament as the listener explores.
+
+The sound combines acoustic instrument samples with numerical models for
+paired strings, plucked strings, resonant membranes, wood and shakers.
+Track names and instrumental colors are artistic choices. The pieces do
+not claim to reproduce historical performances.
+
+Sample library
+Versilian Studios Chamber Orchestra 2, Community Edition
+Recorded by Sam Gossner and Simon Dalzell
+Sample cutting by Elan Hickler / Soundemote
+https://github.com/sgossner/VSCO-2-CE
+CC0 1.0 Universal
+https://creativecommons.org/publicdomain/zero/1.0/
+
+The musicians and recording team credited above supplied individual
+instrument samples. The compositions, arrangements and digital performances
+were created separately for this project.
