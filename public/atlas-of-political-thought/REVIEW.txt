@@ -87,15 +87,19 @@ Updates include Astana, Ciudad de la Paz and separate capital functions
 in South Africa. We also corrected a Wake Island label on the Spratly Islands.
 
 The 53 historical snapshots are approximate. A second review changed
-164 names and 58 authority fields across 190 features in 30 snapshots,
+169 names and 61 authority fields across 193 features in 30 snapshots,
 leaving their outlines intact. Examples include the Republic of China in
 1914 and Belgian Congo in 1920. A missing authority cannot establish
 independence.
 
 Selected cautions flag later names, combined territories or unreliable
 boundaries. Some Indigenous labels in 1492 refer to later communities or
-reservations. The 1920 and 1930 outlines incorrectly place Yerevan inside
-the Azerbaijan polygon. Other errors and overlaps may remain. See
+reservations. The source places Yerevan inside a polygon labeled Azerbaijan
+in 1920 and 1930. The atlas now labels that area as a region including
+Armenia and Azerbaijan. A separate outline covering much of eastern
+Anatolia incorrectly carried the label Armenia in those years and 1938.
+We removed the single-government claims for both areas. The underlying
+polygons still have imprecise edges. Other errors may remain. See
 ./history/NOTICE.txt and the references in ./history/source.zip.
 
 https://www.naturalearthdata.com/
