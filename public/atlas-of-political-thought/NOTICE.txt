@@ -19,9 +19,32 @@ https://science.nasa.gov/svs/moon-phase-and-libration-2023/
 https://assets.science.nasa.gov/content/dam/science/cds/svs/a000000/a005000/a005048/phase_waxing_crescent-2028_print.jpg
 https://www.nasa.gov/nasa-brand-center/images-and-media/
 
-The star field, spiral galaxy, star cluster and comet are original
-procedural illustrations. Positions, sizes, motion and lunar phase
-are decorative and independent of the year shown in the atlas.
+The sky combines programmatically drawn stars with three astronomical
+images. The images are cropped, rotated, reduced in brightness, toned and
+blended into a fictional panorama for the atlas and its trailer. The spiral
+galaxy, star cluster and comet are illustrations. The arrangement, scale,
+motion and lunar phase are decorative and independent of the map year.
+
+Hubble’s Wide View of ‘Mystic Mountain’ in Infrared
+NASA, ESA, and M. Livio and the Hubble 20th Anniversary Team (STScI).
+https://images.nasa.gov/details/GSFC_20171208_Archive_e002058
+https://www.flickr.com/photos/gsfc/4545192059/
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+https://www.stsci.edu/copyright
+
+Carina Nebula Details, Great Clouds
+Hubble image by NASA, ESA, N. Smith (University of California, Berkeley),
+and The Hubble Heritage Team (STScI/AURA). CTIO image by N. Smith
+(University of California, Berkeley) and NOAO/AURA/NSF.
+https://science.nasa.gov/asset/hubble/carina-nebula-details-great-clouds/
+https://www.flickr.com/photos/gsfc/4398656115/
+CC BY 2.0 https://creativecommons.org/licenses/by/2.0/
+
+Hubble Revisits the Veil Nebula (2021)
+ESA/Hubble & NASA, Z. Levay.
+https://science.nasa.gov/missions/hubble/hubble-revisits-the-veil-nebula/
+https://esahubble.org/copyright/
+CC BY 4.0 https://creativecommons.org/licenses/by/4.0/
 
 
 GEOGRAPHY
@@ -141,7 +164,7 @@ The animated opening uses the atlas's geographic textures. The lights are an
 illustrative pattern based on mapped settlements from Natural Earth, with
 procedural clusters and trails. They do not measure observed nighttime lighting.
 
-The compass, globe emblem, procedural sky and engraved landscape illustrations
+The compass, globe emblem, synthetic stars and engraved landscape illustrations
 were created for this atlas. The star field is artistic. The original narrative
 summaries, definitions, interface copy and translations were prepared for this
 project with AI assistance. The atlas provides English, French, German, Arabic,
