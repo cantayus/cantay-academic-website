@@ -1,0 +1,118 @@
+ATLAS OF POLITICAL THOUGHT
+What we checked and how to read the maps
+
+Each layer answers a different question. A leader’s economic position, the
+largest party’s vote share and public confidence in parliament can point in
+different directions. None measures the beliefs of an entire population.
+
+We compared the records below with the cited releases and checked selected
+claims against additional sources. Agreement with a dataset can still leave
+errors or disputed judgments intact. Coverage varies by place and year.
+See ./NOTICE.txt for full credits and reuse terms.
+
+
+LEADERS AND ECONOMIC IDEOLOGY
+
+All 10,728 economic classifications in 173 series from 1945 to 2020 match
+Bastian Herre’s year-end leader variable. We excluded 167 records with no
+applicable leader and 97 for entities without separate modern map areas.
+“Unknown” means insufficient evidence. “None” means the source explicitly
+assigns no economic ideology.
+
+We corrected names or identities in 106 records and two party labels.
+China’s 1945 entry now shows Chiang Kai-shek because Chen Gongbo’s tenure
+ended in August. Herre’s choice of effective leader can differ from the
+formal head of government. In Hungary he identifies Mátyás Rákosi in 1945,
+when Zoltán Tildy was prime minister at year-end. We retained Herre’s
+economic codes even where his head-of-government column differs.
+
+https://doi.org/10.7910/DVN/RTLDXF
+https://www.worldstatesmen.org/China.html
+https://www.worldstatesmen.org/Hungary.htm
+
+
+POLITICAL SYSTEMS
+
+All 30,432 classifications in 177 series from 1789 to 2025 match Our World
+in Data’s version of Regimes of the World, based on V-Dem v16. We filtered
+geographic series and encoded four categories numerically. We left gaps
+such as divided Germany in 1970.
+
+Our World in Data uses historical estimates before 1900 and classifies
+systems without regularly scheduled legislative elections as closed
+autocracies. This changes some V-Dem classifications. It also assigns
+some earlier regimes to present-day territories. Bangladesh, for example,
+uses India’s series through 1946 and Pakistan’s for 1947–1970.
+
+The indicator metadata lists CC BY 4.0 for the original data.
+https://ourworldindata.org/grapher/political-regime
+https://api.ourworldindata.org/v1/indicators/1210053.metadata.json
+
+
+ELECTIONS, CABINETS AND PARTY DIVERSITY
+
+We checked 5,616 vote shares and party families in 659 elections, plus
+1,252 cabinet records across 37 countries, against ParlGov. We corrected
+election dates for Türkiye, Norway, Bulgaria, Poland, Slovakia and Slovenia.
+For Canada in 2021 we recalculated six shares from official counts using
+17,034,243 valid votes. Poland in 1989 and Lithuania in 1990 lacked shares.
+
+These layers show the latest available event through the selected year.
+Check the event date, especially across gaps. Coverage ends in June 2023.
+Election colors follow the largest reported party or list. In 109 contests
+another family had a larger combined share. Diversity uses combined family
+shares normalized to the reported total. Small parties may be missing and
+ParlGov assigns each party one family across time.
+
+https://doi.org/10.7910/DVN/2VZ5ZC
+https://www.elections.ca/res/rep/off/ovr2021app/53/table8E.html
+
+
+CONFIDENCE IN PARLIAMENT
+
+All 407 estimates for 114 places match the published Integrated Values
+Surveys results rounded to one decimal place. They measure the weighted
+percentage reporting a great deal or quite a lot of confidence in parliament.
+The seven dates mark survey wave ends. For example, 2022 covers fieldwork
+from 2017 to 2022. UK estimates cover Great Britain. The series supplies
+no confidence intervals. Small differences may reflect sampling uncertainty.
+
+https://ourworldindata.org/grapher/trust-state-institutions-wvs
+
+
+PLACES AND HISTORICAL BOUNDARIES
+
+Statistical layers use modern geography even for predecessor states.
+Updates include Astana, Ciudad de la Paz and separate capital functions
+in South Africa. We also corrected a Wake Island label on the Spratly Islands.
+
+The 53 historical snapshots are approximate. A second review changed
+164 names and 58 authority fields across 190 features in 30 snapshots,
+leaving their outlines intact. Examples include the Republic of China in
+1914 and Belgian Congo in 1920. A missing authority cannot establish
+independence.
+
+Selected cautions flag later names, combined territories or unreliable
+boundaries. Some Indigenous labels in 1492 refer to later communities or
+reservations. The 1920 and 1930 outlines incorrectly place Yerevan inside
+the Azerbaijan polygon. Other errors and overlaps may remain. See
+./history/NOTICE.txt and the references in ./history/source.zip.
+
+https://www.naturalearthdata.com/
+https://github.com/aourednik/historical-basemaps
+
+
+THINKERS, JOURNEYS AND DATES
+
+All 30 thinker profiles, 9 journeys and 24 calendar dates have source links.
+Some links provide background. A connection can indicate criticism or
+reading and does not imply agreement or a personal meeting.
+
+An editorial review in seven languages covered the original 15 profiles,
+20 connections, 30 stops in six journeys and 15 definitions. Revisions
+clarified the paraphrase of the Seneca Falls declaration, Blaise Diagne’s
+role in the 1919 Pan-African Congress and both Paris Agreement temperature
+goals. The review did not include external specialist certification.
+
+https://www.nps.gov/wori/learn/historyculture/declaration-of-sentiments.htm
+https://www.blackpast.org/global-african-history/pan-african-congresses-1900-1945/
