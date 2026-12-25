@@ -7,6 +7,7 @@ import {withBasePath,deepMapLocalUrls} from '@/lib/paths';
 
 type Project = {
   id:string; name:string; kind?:string; description:string; features?:string[];
+  teachingPrompt?:string;
   url?:string; links?:{label:string;url:string}[]; install?:string; paperId?:string;
   figureId?:string; example?:Record<string,any>; packageName?:string;
   packageDescription?:string; collaborators?:string[]; images?:Record<string,any>;
@@ -70,17 +71,49 @@ export function PlayablePastFeature({profile,compact=false}:{profile:Props['prof
   </section>;
 }
 
+export function PoliticalAtlasFeature({profile, context}: {
+  profile: Props['profile'];
+  context: 'home' | 'software' | 'teaching';
+}) {
+  const atlas = projects(profile).find(project => project.id === 'atlas-of-political-thought');
+  if (!atlas?.url || !atlas.images) return null;
+
+  const Heading = context === 'home' ? 'h3' : 'h2';
+  const description = context === 'teaching' ? atlas.teachingPrompt : atlas.description;
+  const {preview, alt, width, height} = atlas.images;
+  return (
+    <section className="political-atlas-feature" aria-labelledby={atlas.id}>
+      <figure>
+        <a href={atlas.url} aria-label={`Open ${atlas.name}`}>
+          <img src={withBasePath(preview)} alt={alt} width={width} height={height} loading="lazy" decoding="async" />
+        </a>
+        <figcaption>
+          Political power in 2020 · <a href={`${atlas.url}NOTICE.txt`}>Map sources and credits</a>
+        </figcaption>
+      </figure>
+      <div>
+        <span className="eyebrow">{atlas.kind}</span>
+        <Heading id={atlas.id}>{atlas.name}</Heading>
+        <p>{description}</p>
+        <a className="button button-green" href={atlas.url}>Open the atlas</a>
+      </div>
+    </section>
+  );
+}
+
 export function HomeSoftwareSection({profile}:{profile:Props['profile']}){
   const featured=projects(profile).filter(p=>['software-whospoke','software-lumos','software-devise'].includes(p.id));
-  return <section className="section page-width home-software"><div className="section-heading"><div><h2>Research software</h2></div><div className="section-heading-side"><p>Python tools for visual data, speech, video, and the web.</p><a className="text-link" href={withBasePath("/software")}>All software</a></div></div>
+  return <section className="section page-width home-software"><div className="section-heading"><div><h2>Research and teaching software</h2></div><div className="section-heading-side"><p>Interactive maps, digital heritage collections and Python tools.</p><a className="text-link" href={withBasePath("/software")}>All software</a></div></div>
     <div className="home-software-index">{featured.map(project=><article key={project.id}><h3><a href={withBasePath(`/software#${project.id}`)}>{project.name}</a></h3><p>{project.description}</p></article>)}</div>
+    <PoliticalAtlasFeature profile={profile} context="home"/>
     <PlayablePastFeature profile={profile} compact/>
   </section>;
 }
 
 export function SoftwarePage({profile,open}:Props){
-  const packages=projects(profile).filter(p=>p.id!=='software-playable-past');
-  return <main id="main-content" className="page-width software-page"><div className="page-heading"><h1>Research software</h1><p>{profile.writing?.softwareIntro}</p></div>
+  const packages=projects(profile).filter(p=>p.id!=='software-playable-past' && p.id!=='atlas-of-political-thought');
+  return <main id="main-content" className="page-width software-page"><div className="page-heading"><h1>Research and teaching software</h1><p>{profile.writing?.softwareIntro}</p></div>
+    <PoliticalAtlasFeature profile={profile} context="software"/>
     <PlayablePastFeature profile={profile}/>
     <section className="software-catalog" aria-labelledby="python-tools"><div className="section-heading"><div><h2 id="python-tools">Python tools</h2></div></div>
       <nav className="software-jump-links" aria-label="Software projects">{packages.map(p=><a key={p.id} href={withBasePath(`#${p.id}`)}>{p.name}</a>)}</nav>

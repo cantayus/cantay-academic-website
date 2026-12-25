@@ -1,5 +1,326 @@
 [
   {
+    "id": "academical-village",
+    "title": "The Academical Village: Walking Networks and Student Success on American College Campuses",
+    "authors": [
+      "Cantay Caliskan",
+      "Mija Aleksandraviciute",
+      "Jingwen Hu",
+      "Niels Weisbeek"
+    ],
+    "year": 2026,
+    "status": "Working paper",
+    "venue": null,
+    "topics": [
+      "Social behavior",
+      "Research methods"
+    ],
+    "methods": [
+      "OpenStreetMap network reconstruction",
+      "Shortest-path analysis",
+      "Institution-level regression",
+      "Split-sample validation"
+    ],
+    "summary": "We mapped the shortest walks between buildings on 2,112 U.S. campuses. Among four-year colleges of comparable size, graduation rates were higher where walks were shorter and paths formed more loops. The maps show possible routes. We could not observe which paths students took or whom they met.",
+    "question": "How do graduation rates vary with the length of walks between campus buildings and the number of routes that connect them?",
+    "findings": [
+      "Across 1,331 four-year institutions, a one-standard-deviation increase in independent loops per kilometer of path corresponded to a 0.81 percentage-point higher six-year graduation rate after adjustment. The 95 percent interval was 0.31 to 1.31 points.",
+      "A one-standard-deviation decrease in log median walking distance corresponded to a 1.45 percentage-point higher six-year graduation rate. When the model included both distance and loop density, both estimates shrank and their intervals included zero.",
+      "Concentrating routes on a few shared paths carried no graduation advantage. The association with loop density was also no stronger at highly residential colleges, leaving the role of everyday encounters unresolved."
+    ],
+    "links": [
+      {
+        "label": "Full paper",
+        "url": "/papers/academical-village.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7863678"
+      }
+    ],
+    "fullTextReviewed": true,
+    "sourceBasis": "Author-supplied SSRN manuscript, draft of December 2026. Reviewed the network reconstruction, discovery and validation samples, adjusted estimates in Table 2, and discussion of what campus maps can measure.",
+    "sourceUrls": [
+      "/papers/academical-village.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7863678"
+    ],
+    "ssrnId": "7863678"
+  },
+  {
+    "id": "campus-beauty-premium",
+    "title": "The Campus Beauty Premium: Street-Level Appearance and Student Persistence at 454 U.S. Colleges and Universities",
+    "authors": [
+      "Cantay Caliskan",
+      "Mija Aleksandraviciute",
+      "Jingwen Hu",
+      "Niels Weisbeek"
+    ],
+    "year": 2026,
+    "status": "Working paper",
+    "venue": null,
+    "topics": [
+      "Artificial intelligence",
+      "Social behavior",
+      "Research methods"
+    ],
+    "methods": [
+      "Street-level imagery",
+      "Vision–language modeling",
+      "Institution-level regression",
+      "Sensitivity analysis"
+    ],
+    "summary": "We rated 1.54 million Google Street View panoramas to ask whether students are more likely to return and graduate at colleges with more attractive grounds. Across 454 U.S. colleges, the association was strongest among lower-rated campuses. The study compares colleges and cannot establish what would happen if one improved its grounds.",
+    "question": "Do students return and graduate at higher rates at colleges with more attractive campuses?",
+    "findings": [
+      "A one-standard-deviation higher appearance score corresponded to a 1.0 percentage-point higher first-year retention rate and a 1.4-point higher six-year graduation rate after adjustment for differences among institutions.",
+      "In the original sample of 274 colleges, the lowest-rated fifth had an adjusted six-year graduation rate 5.7 percentage points below the other colleges. The gap was 3.1 points in the expanded sample. Above the median rating, neither outcome rose detectably with appearance.",
+      "Adding average admissions test scores reduced the estimates for the appearance index by 30 to 42 percent. Both intervals then included zero, although the separate beauty rating remained associated with both outcomes."
+    ],
+    "links": [
+      {
+        "label": "Full paper",
+        "url": "/papers/campus-beauty-premium.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7848125"
+      }
+    ],
+    "fullTextReviewed": true,
+    "sourceBasis": "Author-supplied SSRN manuscript, draft of December 2026. Reviewed the full study, including the expanded-sample estimates in Table 5 and the limits of institution-level comparisons.",
+    "sourceUrls": [
+      "/papers/campus-beauty-premium.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7848125"
+    ],
+    "ssrnId": "7848125"
+  },
+  {
+    "id": "anatomy-american-college-campus",
+    "title": "Anatomy of the American College Campus: A Longitudinal Analysis of 2.4 Million Street-Level Images",
+    "authors": [
+      "Cantay Caliskan",
+      "Mija Aleksandraviciute",
+      "Jingwen Hu",
+      "Niels Weisbeek"
+    ],
+    "topics": [
+      "Environmental studies",
+      "Research methods",
+      "Artificial intelligence"
+    ],
+    "methods": [
+      "Longitudinal geospatial analysis",
+      "Image segmentation and object detection",
+      "Vision–language model ratings",
+      "Matched campus and street comparisons"
+    ],
+    "summary": "We examined 2.4 million Google Street View panoramas taken from 2007 to 2026. Across 553 campuses, images taken on campus showed 38% more people than images from bordering streets. Vegetation filled the same share of both views.",
+    "question": "What can repeated street-level images tell us about how American campuses differ from their surroundings and how campus life changes over time?",
+    "findings": [
+      "Across 553 campuses with at least 50 images in each setting, on-campus images showed 38% more people per image than bordering streets. Vegetation occupied 9.5% of the view in both settings.",
+      "Within campuses, detected people per image were 38% below the mean in July and 40% above it in September. The month of a camera visit matters when comparing campuses.",
+      "Across 316 campuses, the share of sidewalk visible from the road had a rank correlation of −0.02 with the share of pedestrian ways in the mapped network. Visible sidewalk coverage was a poor measure of campus walkability."
+    ],
+    "ssrnId": "7843221",
+    "year": 2026,
+    "status": "Working paper",
+    "venue": null,
+    "links": [
+      {
+        "label": "Full paper",
+        "url": "/papers/anatomy-american-college-campus.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7843221"
+      }
+    ],
+    "fullTextReviewed": true,
+    "sourceBasis": "Full text, figures, and supplementary material reviewed in the author-supplied December 2026 manuscript.",
+    "sourceUrls": [
+      "/papers/anatomy-american-college-campus.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7843221"
+    ]
+  },
+  {
+    "id": "weimar-echo-and-rebuttal",
+    "title": "Did Weimar’s Democrats Learn to Speak Like Their Enemies? Echo and Rebuttal in the Reichstag, 1924–1932",
+    "authors": [
+      "Cantay Caliskan"
+    ],
+    "topics": [
+      "Political science",
+      "Research methods"
+    ],
+    "methods": [
+      "Text classification",
+      "Within-deputy comparisons",
+      "Language-model stance coding"
+    ],
+    "summary": "I analyzed 13,327 speech segments by 366 Reichstag deputies. After the Nazis’ electoral gains in 1930, democratic deputies used more of their opponents’ language. They often repeated those words to argue against them, which made their speeches look more similar.",
+    "question": "When Weimar’s democratic deputies used their opponents’ language, were they echoing an argument or challenging it?",
+    "findings": [
+      "After September 1930, deputies’ speeches moved 0.19 standard deviations closer to Nazi-bloc speech and 0.11 closer to Communist speech compared with 1928–30.",
+      "Resemblance to Nazi-bloc speech fell by 0.76 standard deviations during the far-right walkout and rose by 0.47 after its return. Several parties walked out together, and the agenda could also have changed.",
+      "Across 1,547 passages sampled for stance coding, estimated rebuttals of right-wing terms rose from 2.5 to 15.7 per 1,000 mainstream sentences after the election. Echoes and concessions rose from 5.4 to 11.9. The size of each increase depends on the baseline period."
+    ],
+    "ssrnId": "7836539",
+    "year": 2026,
+    "status": "Working paper",
+    "venue": null,
+    "links": [
+      {
+        "label": "Full paper",
+        "url": "/papers/weimar-echo-and-rebuttal.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7836539"
+      }
+    ],
+    "fullTextReviewed": true,
+    "sourceBasis": "Full text, figures, and supplementary material reviewed in the author-supplied December 2026 manuscript.",
+    "sourceUrls": [
+      "/papers/weimar-echo-and-rebuttal.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7836539"
+    ]
+  },
+  {
+    "id": "yellow-veto",
+    "title": "The Yellow Veto: Where the Taxi Lobby Wins in Turkish Cities",
+    "authors": [
+      "Cantay Caliskan"
+    ],
+    "year": 2026,
+    "status": "Working paper",
+    "venue": null,
+    "topics": [
+      "Political science"
+    ],
+    "methods": [
+      "Comparative policy analysis",
+      "Text analysis",
+      "Large language models"
+    ],
+    "summary": "I traced 46,791 proposals before 14 Turkish transport boards. In four cities, boards were more likely to block proposals that threatened existing operators’ earnings. Across all boards, the difference was close to zero.",
+    "question": "When do Turkish transport boards block proposals that would threaten incumbent operators’ earnings?",
+    "findings": [
+      "I found little evidence that adding five state representatives in 2020 made municipal proposals more vulnerable to rejection or deferral in opposition cities. Moving the reform date earlier in a placebo test produced a larger estimated decline in blocking.",
+      "Proposals threatening incumbents’ earnings were blocked more often than neutral proposals in the same month by 19 percentage points in Hatay, 25 in İzmir, 26 in Mersin and 33 in Malatya. Across boards, the estimated gap was close to zero.",
+      "After the 2020 reform, İstanbul recorded dissent on 127 of 134 votes on proposals adverse to incumbents and 80 of 1,154 other votes. Most divided votes came from two meetings that considered vehicle conversions route by route."
+    ],
+    "links": [
+      {
+        "label": "Full paper",
+        "url": "/papers/yellow-veto.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7822880"
+      }
+    ],
+    "fullTextReviewed": true,
+    "sourceBasis": "Author-supplied 31-page manuscript (ssrn-7822880.pdf), December 2026.",
+    "sourceUrls": [
+      "/papers/yellow-veto.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7822880"
+    ],
+    "ssrnId": "7822880"
+  },
+  {
+    "id": "faces-diplomacy",
+    "title": "Faces of Diplomacy: A Corpus of Filmed Meetings between American Presidents and Foreign Leaders",
+    "authors": [
+      "Cantay Caliskan",
+      "Ilgaz Kuscu"
+    ],
+    "year": 2026,
+    "status": "Working paper",
+    "venue": null,
+    "topics": [
+      "Political science",
+      "Research methods"
+    ],
+    "methods": [
+      "Multimodal video analysis",
+      "Computer vision",
+      "Facial-expression analysis"
+    ],
+    "summary": "We assembled 214 hours of footage from meetings between U.S. presidents and foreign leaders. We matched recordings of the same encounter and used language models and computer vision to identify gestures and expressions. The main sample covers 920 meetings from 1925 to 2025.",
+    "question": "Which presidential meetings survive on video, and what can researchers measure about the exchanges the cameras captured?",
+    "findings": [
+      "The main sample contains 1,711 videos featuring 16 presidents and 406 principal counterparts from 119 countries. It covers 799 meetings listed by the State Department and 121 additional encounters.",
+      "Coverage varies by occasion. Among listed meetings with data on prior bilateral relations, the estimated probability of finding qualifying footage was 18.4 percentage points lower for multilateral summits and conferences than for working visits.",
+      "Of 901 meetings we could score, 343 (38%) contained at least one display of tension, reserve, hostility or negative emotion. These displays were more likely to appear when more footage of a meeting survived."
+    ],
+    "links": [
+      {
+        "label": "Full paper",
+        "url": "/papers/faces-diplomacy.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7798639"
+      }
+    ],
+    "fullTextReviewed": true,
+    "sourceBasis": "Author-supplied 56-page manuscript (ssrn-7798639.pdf), December 2026.",
+    "sourceUrls": [
+      "/papers/faces-diplomacy.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7798639",
+      "https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/view"
+    ],
+    "ssrnId": "7798639"
+  },
+  {
+    "id": "emotional-displays-bilateral",
+    "title": "Emotional Displays and Bilateral Relations: Evidence from 920 Filmed Meetings of American Presidents",
+    "authors": [
+      "Cantay Caliskan",
+      "Ilgaz Kuscu"
+    ],
+    "year": 2026,
+    "status": "Working paper",
+    "venue": null,
+    "topics": [
+      "Political science",
+      "Social behavior"
+    ],
+    "methods": [
+      "Multimodal video analysis",
+      "Facial-expression analysis",
+      "Out-of-sample prediction"
+    ],
+    "summary": "We studied 920 meetings between U.S. presidents and foreign leaders from 1925 to 2025. Smiles and other positive displays told us little about cooperation between the two countries before or after a meeting. U.S. presidents were much more likely to initiate welcoming gestures at home than abroad.",
+    "question": "Do leaders’ public displays reveal how their countries have been cooperating or how cooperation will change after they meet?",
+    "findings": [
+      "A one-standard-deviation increase in positive display corresponded to 0.037 more points on the cooperation index over the next three months. The 95% interval ranged from −0.037 to 0.110 and widened when we accounted for measurement error.",
+      "US presidents initiated 90% of hosting gestures at home and 27% in the partner’s country. The adjusted difference was 60 percentage points.",
+      "Language models coded tension in 16.8% of segments with press questions and 2.6% of other segments. The same model coded both the questions and the tension in each video, which could contribute to the difference."
+    ],
+    "links": [
+      {
+        "label": "Full paper",
+        "url": "/papers/emotional-displays-bilateral.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7798638"
+      }
+    ],
+    "fullTextReviewed": true,
+    "sourceBasis": "Author-supplied 117-page manuscript (ssrn-7798638.pdf), December 2026.",
+    "sourceUrls": [
+      "/papers/emotional-displays-bilateral.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7798638",
+      "https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/view"
+    ],
+    "ssrnId": "7798638",
+    "formerTitles": [
+      "Emotional Displays and Bilateral Relations: Evidence from 1,178 Filmed Meetings of American Presidents"
+    ]
+  },
+  {
     "id": "who-do-judges-challenge",
     "title": "Who Do Judges Challenge? Vocal Pitch and Judicial Voting at the European Court of Human Rights",
     "authors": [
@@ -2524,66 +2845,6 @@
     ],
     "methods": [],
     "summary": "A project on the visibility of state and party power in everyday public space.",
-    "question": null,
-    "findings": [],
-    "links": [
-      {
-        "label": "CV listing",
-        "url": "https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/view"
-      }
-    ],
-    "fullTextReviewed": false,
-    "sourceBasis": "Latest local résumé (21 November 2026); title and bibliographic listing only.",
-    "sourceUrls": [
-      "https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/view"
-    ]
-  },
-  {
-    "id": "faces-diplomacy",
-    "title": "Faces of Diplomacy: A Corpus of Filmed Meetings between American Presidents and Foreign Leaders",
-    "authors": [
-      "Cantay Caliskan",
-      "I. Kuscu"
-    ],
-    "year": null,
-    "status": "Work in progress",
-    "venue": null,
-    "topics": [
-      "Political science",
-      "Research methods"
-    ],
-    "methods": [],
-    "summary": "A project assembling a corpus of filmed diplomatic meetings involving American presidents.",
-    "question": null,
-    "findings": [],
-    "links": [
-      {
-        "label": "CV listing",
-        "url": "https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/view"
-      }
-    ],
-    "fullTextReviewed": false,
-    "sourceBasis": "Latest local résumé (21 November 2026); title and bibliographic listing only.",
-    "sourceUrls": [
-      "https://drive.google.com/file/d/1rqZ5jQbMB5JMQ_7ndOupVlJQ4uwQImdr/view"
-    ]
-  },
-  {
-    "id": "emotional-displays-bilateral",
-    "title": "Emotional Displays and Bilateral Relations: Evidence from 1,178 Filmed Meetings of American Presidents",
-    "authors": [
-      "Cantay Caliskan",
-      "I. Kuscu"
-    ],
-    "year": null,
-    "status": "Work in progress",
-    "venue": null,
-    "topics": [
-      "Political science",
-      "Social behavior"
-    ],
-    "methods": [],
-    "summary": "A project examining emotional displays and bilateral relations using filmed presidential meetings.",
     "question": null,
     "findings": [],
     "links": [

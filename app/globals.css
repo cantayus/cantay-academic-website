@@ -168,7 +168,24 @@ h1 em,h2 em,h3 em{font-style:normal;color:inherit}
 @media(max-width:1100px){html{scroll-padding-top:160px}.header-inner{display:grid;grid-template-columns:minmax(0,1fr) auto;height:auto;gap:9px 20px;padding-block:17px 12px}.header-inner>.wordmark{grid-column:1;grid-row:1;justify-self:start}.header-controls{grid-column:2;grid-row:1;justify-self:end}.main-nav{display:flex;position:static;grid-column:1/-1;grid-row:2;flex-wrap:wrap;align-items:center;gap:3px 24px;padding:0;background:transparent;border:0;box-shadow:none}.main-nav>a{width:auto;font-size:.9375rem;line-height:1.4;padding-block:8px}.main-nav .nav-work{border:0;padding-left:0}.menu-toggle{display:none}}
 @media(max-width:600px){.header-inner{padding-block:15px 9px;gap:8px 16px}.main-nav{gap:1px 19px}.main-nav>a{font-size:.875rem;padding-block:8px}.theme-toggle{padding-left:0}}
 
-/* Research software and the Playable Past collection. */
+/* Research and teaching software. */
+.political-atlas-feature {
+  display:grid;
+  grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);
+  align-items:center;
+  gap:clamp(30px,4vw,60px);
+  padding-block:46px;
+  border-top:1px solid var(--rule);
+}
+.political-atlas-feature img {display:block;width:100%;height:auto}
+.political-atlas-feature figcaption {margin-top:12px;color:var(--muted);font-size:.8125rem;line-height:1.5}
+.political-atlas-feature figcaption a {text-decoration:underline}
+.political-atlas-feature :is(h2,h3) {margin-top:12px;font-size:clamp(2.4rem,4vw,3.8rem);line-height:1.08}
+.political-atlas-feature p {margin-block:20px 25px;line-height:1.75}
+.mentorship-block + .political-atlas-feature {margin-top:52px;padding-bottom:0}
+@media(max-width:850px) {
+  .political-atlas-feature {grid-template-columns:1fr;padding-block:32px}
+}
 .software-page{padding-bottom:110px}
 .playable-past-feature{display:grid;grid-template-columns:1.1fr 1fr;gap:46px;padding:38px;background:var(--surface);border:1px solid var(--rule);border-top:2px solid var(--red);align-items:start}
 .heritage-visual,.heritage-copy{min-width:0}

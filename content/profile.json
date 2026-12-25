@@ -411,6 +411,20 @@
         "depictions": 1452
       },
       "affiliation": "University of Rochester"
+    },
+    {
+      "id": "atlas-of-political-thought",
+      "name": "Atlas of Political Thought",
+      "kind": "Educational software",
+      "url": "https://www.cantaycaliskan.net/atlas-of-political-thought/",
+      "description": "Explore political ideas on an interactive globe. Follow a guided journey, trace connections among 30 thinkers, or move through time to compare elections, governing parties and public confidence in parliament.",
+      "teachingPrompt": "Which parties won the most votes, and which ones formed a government? Choose a country and compare the electoral support and governing parties maps. Move the timeline to see how the answer changes across elections.",
+      "images": {
+        "preview": "/software/atlas-of-political-thought.webp",
+        "alt": "The globe centered on Africa and Europe, with countries colored by their leaders’ economic orientation in 2020 and a map key at left.",
+        "width": 1600,
+        "height": 960
+      }
     }
   ],
   "games": [
@@ -588,8 +602,7 @@
       "title": "Resurrecting Theology: When Historical Scholars Confront the Modern World Through AI",
       "institution": "Hamad Bin Khalifa University",
       "date": "December 2026",
-      "year": 2026,
-      "upcoming": true
+      "year": 2026
     },
     {
       "id": "talk-ai-humanities-rochester-2026-11",
@@ -689,7 +702,7 @@
       }
     ],
     "aboutIntro": "I am also a research leader with the Oxford Computational Political Science Group for 2026–2027. My research uses computer vision, language models, and network analysis to study politics and social behavior. I develop open-source tools and work with student researchers.",
-    "softwareIntro": "I develop and collaborate on Python tools for working with images, video, speech, and the web. These projects turn research methods into software that others can inspect, adapt, and use."
+    "softwareIntro": "I build interactive tools for exploring political ideas and digital heritage. I also develop and collaborate on Python tools for analyzing images, video, speech, and the web."
   },
   "editorialPreferences": {
     "excludedWebsiteSections": [
@@ -717,11 +730,13 @@
     "softwarePresentation": "Keep a prominent Software section and highlight PlayablePast.com. Use verified public repository examples or original paper figures, preserve image credits, and distinguish published Python packages from research implementations. Do not use promotional composite illustrations with unclear provenance. Do not expose private repository links or invent package-install commands."
   },
   "featuredResearch": [
+    "academical-village",
+    "campus-beauty-premium",
+    "anatomy-american-college-campus",
+    "weimar-echo-and-rebuttal",
+    "yellow-veto",
     "who-do-judges-challenge",
-    "judicial-coalitions",
-    "cf-rcp",
-    "judicial-voice",
-    "partisan-visibility",
-    "resurrecting-theology"
+    "faces-diplomacy",
+    "emotional-displays-bilateral"
   ]
 }
