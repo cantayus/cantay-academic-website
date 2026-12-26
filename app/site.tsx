@@ -135,7 +135,7 @@ function Privacy({ profile }: { profile: Record<string, any> }) {
         <AnalyticsPreference measurementId={analyticsMeasurementId} />
       </> : <p>Analytics is currently inactive.</p>}
       <h2>External services</h2>
-      <p>Research papers, games, Google Drive, and Google Forms may open on external services. The CV page loads a Google Drive preview. The research application contacts Google when you choose to load it. Those services have their own privacy practices.</p>
+      <p>Research papers, games, and Google Forms may open on external services. The research application contacts Google when you choose to load it. Those services have their own privacy practices.</p>
       <h2>Contact</h2>
       <p>Questions about this website can be sent to <a href={withBasePath(`mailto:${profile.email}`)}>{profile.email}</a>.</p>
     </div>
