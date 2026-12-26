@@ -1,5 +1,72 @@
 [
   {
+    "id": "defense-visits",
+    "title": "A global dataset of visits abroad by defense ministers and military chiefs, 2000–2026",
+    "authors": [
+      "Cantay Caliskan"
+    ],
+    "year": 2026,
+    "status": "Working paper",
+    "venue": null,
+    "topics": [
+      "Political science",
+      "Research methods"
+    ],
+    "methods": [
+      "Event data collection",
+      "Record linkage",
+      "Large language models",
+      "Network analysis"
+    ],
+    "summary": "I traced 22,041 reported visits abroad by defense ministers and senior military officers representing 176 countries, NATO and the European Union. The records cover 195 destinations. For 40.9% of visits, the only reports I found came from outside the visiting country or organization.",
+    "question": "Which countries exchange visits by senior defense officials, and how much of that travel can we trace through public records?",
+    "findings": [
+      "I linked 39,937 reports to 10,262 visits by defense ministers and 11,779 by senior military officers. Each stop in a different country counts as a separate visit.",
+      "From 2013 to 2018, 52 countries had records of incoming and outgoing bilateral visits every year. Within this group, 46.4% of country pairs linked by a defense obligation exchanged visits in both directions, compared with 17.0% of other pairs.",
+      "The number of countries with a domestic source rose from 13 in 2000 to 110 in 2025. As reporting expanded, recorded visits increased too, making it difficult to tell how much travel itself grew."
+    ],
+    "links": [
+      {
+        "label": "Full paper",
+        "url": "/papers/defense-visits.pdf"
+      },
+      {
+        "label": "SSRN",
+        "url": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7867718"
+      },
+      {
+        "label": "Dataset and codebook",
+        "url": "https://github.com/cantayus/military-visits"
+      }
+    ],
+    "fullTextReviewed": true,
+    "sourceBasis": "Author-supplied December 2026 manuscript, including the coverage and validation analyses and Table 10. The public version 8 dataset covers January 1, 2000 through December 22, 2026.",
+    "sourceUrls": [
+      "/papers/defense-visits.pdf",
+      "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=7867718",
+      "https://github.com/cantayus/military-visits"
+    ],
+    "ssrnId": "7867718",
+    "stories": [
+      {
+        "id": "counting-defense-visits",
+        "title": "How I counted visits",
+        "paragraphs": [
+          "A ministry might announce a trip, issue a statement after each meeting and publish a summary when the minister returns. I linked those reports to the same visit. If two officials attended the same meeting abroad, each received a separate entry."
+        ],
+        "limitations": [
+          "In some cases an advance announcement was the only available evidence. Researchers studying completed travel should check for confirmation that the trip took place.",
+          "The comparison between countries with and without defense obligations describes recorded visits. It cannot establish how signing a treaty would change travel."
+        ],
+        "sourceUrl": "/papers/defense-visits.pdf#page=2",
+        "sourcePages": [
+          2,
+          3
+        ]
+      }
+    ]
+  },
+  {
     "id": "academical-village",
     "title": "The Academical Village: Walking Networks and Student Success on American College Campuses",
     "authors": [
